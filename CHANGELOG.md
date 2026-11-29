@@ -1,3 +1,9 @@
+## 0.6.12 (2026-11-29)
+
+### Refactor
+
+- simplify contributor setup (#235)
+
 ## 0.6.11 (2026-11-29)
 
 ### Refactor
