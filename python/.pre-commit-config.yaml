@@ -75,3 +75,5 @@ repos:
       - id: commitizen
       - id: commitizen-branch
         stages: [pre-push]
+
+default_install_hook_types: [pre-commit, pre-push, commit-msg]
