@@ -1,3 +1,9 @@
+## 0.6.14 (2026-12-02)
+
+### Refactor
+
+- **templates**: use prek for ci and devcontainer (#237)
+
 ## 0.6.13 (2026-12-02)
 
 ### Refactor
