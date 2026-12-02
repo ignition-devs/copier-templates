@@ -155,6 +155,6 @@ _message_after_copy: |
 
       $ git init
 
-    3. Install the pre-commit script:
+    3. Install the prek scripts:
 
-      $ pre-commit install
+      $ prek install
