@@ -1,3 +1,9 @@
+## 0.6.13 (2026-12-02)
+
+### Refactor
+
+- **deps**: update coatl-dev/actions action to v7.1.7 (#236)
+
 ## 0.6.12 (2026-11-29)
 
 ### Refactor
