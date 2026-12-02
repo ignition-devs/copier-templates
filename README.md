@@ -20,7 +20,7 @@ ignition-devs [copier] templates for Ignition projects.
 > [!NOTE]
 > This template uses the Ignition [Exchange Resource Style Guide] as reference.
 
-- Automated code checks before committing to version control using [pre-commit]
+- Automated code checks before committing to version control using [prek]
 - Pre-configured tools for code formatting, quality analysis and testing:
   - [coatl-dev/flake8] + [pydoclint]
   - [isort]
@@ -34,7 +34,7 @@ ignition-devs [copier] templates for Ignition projects.
 
 ### jython
 
-- Automated code checks before committing to version control using [pre-commit]
+- Automated code checks before committing to version control using [prek]
 - Pre-configured tools for code formatting, quality analysis and testing:
   - [black]
   - [coatl-dev/flake8] + [pydoclint]
@@ -51,7 +51,7 @@ ignition-devs [copier] templates for Ignition projects.
 
 ### python
 
-- Automated code checks before committing to version control using [pre-commit]
+- Automated code checks before committing to version control using [prek]
 - Pre-configured tools for code formatting, quality analysis and testing:
   - [black]
   - [coatl-dev/flake8] + [pydoclint]
@@ -99,7 +99,7 @@ copier update --defaults
 [isort]: https://pycqa.github.io/isort/
 [make]: https://www.gnu.org/software/make/
 [mypy]: https://coatl-mypy.readthedocs.io/en/v0.971/
-[pre-commit]: https://pre-commit.com/
+[prek]: https://prek.j178.dev/
 [pydoclint]: https://github.com/jsh9/pydoclint
 [pydocstyle]: https://coatl-pydocstyle.readthedocs.io/en/latest/
 [pylint]: https://pylint.readthedocs.io/en/stable/
