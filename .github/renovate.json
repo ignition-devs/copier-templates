@@ -8,6 +8,13 @@
   "ignorePaths": [
     ".github/workflows/**"
   ],
+  "packageRules": [
+    {
+      "matchDatasources": ["pypi"],
+      "matchPackageNames": ["setuptools"],
+      "enabled": false
+    }
+  ],
   "github-actions": {
     "managerFilePatterns": [
       "/(?:^|/)(?:ignition|jython|python)/\\.github/workflows/.+\\.jinja$/"
