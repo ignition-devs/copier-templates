@@ -1,3 +1,9 @@
+## 0.6.17 (2026-12-21)
+
+### Refactor
+
+- **deps**: update coatl-dev/workflows action to v7.1.9 (#240)
+
 ## 0.6.16 (2026-12-15)
 
 ### Refactor
