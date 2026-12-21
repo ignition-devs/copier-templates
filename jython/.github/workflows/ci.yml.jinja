@@ -9,7 +9,7 @@ on:
 
 jobs:
   prek:
-    uses: coatl-dev/workflows/.github/workflows/prek.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
+    uses: coatl-dev/workflows/.github/workflows/prek.yml@fb09a4b9a0f071c947822b90fb94a6f1e39a66c3 # v7.1.9
     with:
       skip-hooks: 'pylint'
       python-version: |
@@ -18,7 +18,7 @@ jobs:
 
   pylint:
     needs: prek
-    uses: coatl-dev/workflows/.github/workflows/pylint.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
+    uses: coatl-dev/workflows/.github/workflows/pylint.yml@fb09a4b9a0f071c947822b90fb94a6f1e39a66c3 # v7.1.9
     with:
       path: 'src'
 
@@ -49,11 +49,11 @@ jobs:
 
   tox-package:
     if: ${% raw %}{{ github.event_name == 'pull_request' }}{% endraw %}
-    uses: coatl-dev/workflows/.github/workflows/tox-docker.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
+    uses: coatl-dev/workflows/.github/workflows/tox-docker.yml@fb09a4b9a0f071c947822b90fb94a6f1e39a66c3 # v7.1.9
 
   tox-stubs:
     if: ${% raw %}{{ github.event_name == 'pull_request' }}{% endraw %}
-    uses: coatl-dev/workflows/.github/workflows/tox.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
+    uses: coatl-dev/workflows/.github/workflows/tox.yml@fb09a4b9a0f071c947822b90fb94a6f1e39a66c3 # v7.1.9
     with:
       python-versions: |
         3.10
