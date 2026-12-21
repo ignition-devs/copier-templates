@@ -7,10 +7,10 @@ on:
 
 jobs:
   tox-package:
-    uses: coatl-dev/workflows/.github/workflows/tox-docker.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
+    uses: coatl-dev/workflows/.github/workflows/tox-docker.yml@fb09a4b9a0f071c947822b90fb94a6f1e39a66c3 # v7.1.9
 
   tox-stubs:
-    uses: coatl-dev/workflows/.github/workflows/tox.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
+    uses: coatl-dev/workflows/.github/workflows/tox.yml@fb09a4b9a0f071c947822b90fb94a6f1e39a66c3 # v7.1.9
     with:
       python-versions: |
         3.9
@@ -21,7 +21,7 @@ jobs:
 
   pypi-publish-package:
     needs: [tox-package]
-    uses: coatl-dev/workflows/.github/workflows/pypi-upload.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
+    uses: coatl-dev/workflows/.github/workflows/pypi-upload.yml@fb09a4b9a0f071c947822b90fb94a6f1e39a66c3 # v7.1.9
     with:
       python-version: '2.7'
       url: '{{ registry_url }}'
@@ -31,7 +31,7 @@ jobs:
 
   pypi-publish-stubs:
     needs: [tox-stubs]
-    uses: coatl-dev/workflows/.github/workflows/pypi-upload.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
+    uses: coatl-dev/workflows/.github/workflows/pypi-upload.yml@fb09a4b9a0f071c947822b90fb94a6f1e39a66c3 # v7.1.9
     with:
       python-version: '3.12'
       url: '{{ registry_url }}'
