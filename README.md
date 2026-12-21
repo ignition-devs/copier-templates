@@ -1,6 +1,6 @@
-# copier-templates
+# ignition-copier-templates
 
-ignition-devs [copier] templates for Ignition projects.
+coatl-dev [copier] templates for Ignition projects.
 
 ## Pre-requisites
 
@@ -74,7 +74,7 @@ ignition-devs [copier] templates for Ignition projects.
 You can generate a project from a template using the copier command-line tool:
 
 ```sh
-copier copy gh:ignition-devs/copier-templates /path/to/destination
+copier copy gh:coatl-dev/ignition-copier-templates /path/to/destination
 ```
 
 ### Updating a project
